@@ -1,29 +1,31 @@
 # MindEase
 
-A Flutter wellness application combining guided meditation, yoga sessions, journaling and personalized user profiles.
+A meditation and yoga app with guided sessions, built to learn audio playback and Firebase sign-in in Flutter.
 
-## Highlights
+## What works
 
-- Guided meditation audio sessions
-- Yoga flows with session guidance
-- Personal journal and daily wellness tracking
-- Firebase Authentication and Google Sign-In
-- Onboarding, profile and settings workflows
-- Persistent preferences and responsive Flutter UI
+- Sign up and log in with email or Google, using Firebase Authentication
+- Meditation sessions with audio playback
+- Yoga sessions with step by step guidance
+- Home screen with sessions and stats
+- Settings with profile edit and logout
 
-## Tech stack
+The journal is a placeholder screen for now.
 
-Flutter, Dart, Firebase Auth, Google Sign-In, Just Audio, SharedPreferences and Google Fonts.
+## Run it
 
-## Run locally
+Create your own Firebase project first. The steps are in `FIREBASE_SETUP.md` and `GOOGLE_OAUTH_SETUP.md`.
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-Configure your own Firebase project before enabling authentication.
+## Built with
 
-## Project status
+Flutter, Dart, Firebase Authentication, Google Sign-In, just_audio, shared_preferences
 
-Portfolio project focused on authentication, audio experiences, multi-screen navigation and polished mobile UI.
+
+## About me
+
+I'm Ashish Kumar, a Flutter developer. More work: [portfolio](https://ashish-kumar-flutter.vercel.app) | [GitHub profile](https://github.com/ashish-kumar108)
